@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Contacto | MisCalculadoras.com.mx</title>
+  <meta name="description" content="Contáctanos para dudas sobre nuestras calculadoras de finiquito, aguinaldo o liquidación en México. Respondemos en menos de 48 horas." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://miscalculadoras.com.mx/contacto" />
+
+  <meta property="og:title" content="Contacto | MisCalculadoras.com.mx" />
+  <meta property="og:description" content="Escríbenos para cualquier duda sobre nuestras herramientas de cálculo laboral y financiero." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://miscalculadoras.com.mx/contacto" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="MisCalculadoras.com.mx" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contacto — MisCalculadoras.com.mx",
+    "url": "https://miscalculadoras.com.mx/contacto",
+    "description": "Formulario de contacto de MisCalculadoras.com.mx",
+    "publisher": {
+      "@type": "Organization",
+      "name": "MisCalculadoras.com.mx",
+      "url": "https://miscalculadoras.com.mx",
+      "email": "contacto@miscalculadoras.com.mx",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "contacto@miscalculadoras.com.mx",
+        "availableLanguage": "Spanish",
+        "areaServed": "MX"
+      }
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <style>
+    /* ── Hero ── */
+    .contact-hero {
+      background: var(--clr-dark);
+      padding: 64px 0 56px;
+      position: relative;
+      overflow: hidden;
+    }
+    .contact-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,185,107,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,185,107,0.05) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 80% 100% at 80% 50%, black 30%, transparent 100%);
+      pointer-events: none;
+    }
+    .contact-hero .container { position: relative; z-index: 1; }
+    .legal-breadcrumb {
+      display: flex; align-items: center; gap: 8px;
+      font-size: 13px; color: rgba(255,255,255,0.35); margin-bottom: 20px;
+    }
+    .legal-breadcrumb a { color: rgba(255,255,255,0.45) !important; text-decoration: none !important; transition: color 0.2s; }
+    .legal-breadcrumb a:hover { color: var(--clr-accent) !important; }
+    .contact-hero-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(0,185,107,0.12); border: 1px solid rgba(0,185,107,0.25);
+      color: #6effc0; font-size: 11px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 5px 14px; border-radius: 999px; margin-bottom: 20px;
+    }
+    .contact-hero-title {
+      font-family: 'Georgia', serif;
+      font-size: clamp(32px, 5vw, 56px);
+      font-weight: 700; color: #f0f4ff;
+      letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 14px;
+    }
+    .contact-hero-title span { color: var(--clr-accent); font-style: italic; }
+    .contact-hero-sub { font-size: 16px; color: rgba(255,255,255,0.45); line-height: 1.7; max-width: 520px; }
+
+    /* ── Layout ── */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 400px;
+      gap: 48px;
+      padding: 64px 0 80px;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .contact-layout { grid-template-columns: 1fr; }
+    }
+
+    /* ── Form ── */
+    .contact-form-wrap {
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: var(--shadow-md);
+    }
+    @media (max-width: 600px) { .contact-form-wrap { padding: 24px; } }
+    .form-header { margin-bottom: 32px; }
+    .form-header-tag {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.1em; color: var(--clr-accent);
+      font-family: 'Courier New', monospace; margin-bottom: 8px;
+    }
+    .form-header h2 {
+      font-family: 'Georgia', serif;
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 700; color: var(--clr-text);
+      letter-spacing: -0.02em; line-height: 1.2;
+    }
+
+    /* Form fields */
+    .contact-form { display: flex; flex-direction: column; gap: 20px; }
+    .cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 600px) { .cf-row { grid-template-columns: 1fr; } }
+    .cf-group { display: flex; flex-direction: column; gap: 8px; }
+    .cf-label {
+      font-size: 12px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.06em; color: var(--clr-text-muted);
+    }
+    .cf-label span { color: var(--clr-accent); margin-left: 2px; }
+    .cf-input, .cf-select, .cf-textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 2px solid var(--clr-border);
+      border-radius: 10px;
+      font-size: 15px;
+      color: var(--clr-text);
+      background: var(--clr-surface);
+      font-family: inherit;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+    }
+    .cf-input:focus, .cf-select:focus, .cf-textarea:focus {
+      border-color: var(--clr-accent);
+      box-shadow: 0 0 0 4px rgba(0,185,107,0.1);
+    }
+    .cf-textarea { resize: vertical; min-height: 120px; line-height: 1.6; }
+    .cf-select { cursor: pointer; appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%234b5563' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 14px center; padding-right: 40px;
+    }
+
+    /* Privacy checkbox */
+    .cf-check-group { display: flex; gap: 12px; align-items: flex-start; }
+    .cf-checkbox { width: 18px; height: 18px; accent-color: var(--clr-accent); flex-shrink: 0; margin-top: 2px; cursor: pointer; }
+    .cf-check-label { font-size: 13px; color: var(--clr-text-muted); line-height: 1.6; }
+    .cf-check-label a { color: var(--clr-accent) !important; text-decoration: underline !important; }
+
+    /* Submit */
+    .cf-submit {
+      width: 100%;
+      background: var(--clr-dark);
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      padding: 16px;
+      font-size: 16px;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .cf-submit:hover { background: #1a1d27; transform: translateY(-1px); }
+    .cf-submit:active { transform: translateY(0); }
+    .cf-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+    /* Success / Error messages */
+    .cf-success {
+      display: none;
+      background: var(--clr-accent-light);
+      border: 1px solid rgba(0,185,107,0.3);
+      border-radius: 12px;
+      padding: 20px 24px;
+      text-align: center;
+    }
+    .cf-success.visible { display: block; }
+    .cf-success-icon { font-size: 36px; margin-bottom: 8px; }
+    .cf-success h3 { font-size: 18px; font-weight: 700; color: var(--clr-text); margin-bottom: 6px; }
+    .cf-success p { font-size: 14px; color: var(--clr-text-muted); }
+
+    /* ── Sidebar info ── */
+    .contact-sidebar { display: flex; flex-direction: column; gap: 16px; }
+    .contact-info-card {
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: 16px;
+      padding: 24px 28px;
+    }
+    .info-card-icon { font-size: 28px; margin-bottom: 12px; }
+    .info-card-title { font-size: 15px; font-weight: 700; color: var(--clr-text); margin-bottom: 6px; }
+    .info-card-text { font-size: 14px; color: var(--clr-text-muted); line-height: 1.65; }
+    .info-card-text a { color: var(--clr-accent) !important; font-weight: 600; }
+    .info-card-text a:hover { text-decoration: underline !important; }
+
+    .contact-dark-card {
+      background: var(--clr-dark);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .contact-dark-card-title {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--clr-accent);
+      font-family: 'Courier New', monospace; margin-bottom: 16px;
+    }
+    .faq-mini-item { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
+    .faq-mini-item:last-child { border-bottom: none; padding-bottom: 0; }
+    .faq-mini-q { font-size: 13px; font-weight: 600; color: rgba(255,255,255,0.8); margin-bottom: 4px; }
+    .faq-mini-a { font-size: 12px; color: rgba(255,255,255,0.4); line-height: 1.5; }
+    .faq-mini-a a { color: var(--clr-accent) !important; }
+
+    .response-badge {
+      display: flex; align-items: center; gap: 10px;
+      background: rgba(0,185,107,0.1); border: 1px solid rgba(0,185,107,0.2);
+      border-radius: 10px; padding: 12px 16px; margin-top: 16px;
+    }
+    .response-badge-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--clr-accent); flex-shrink: 0;
+      animation: pulse-dot 2s infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(0.8); }
+    }
+    .response-badge p { font-size: 13px; color: rgba(255,255,255,0.6); }
+    .response-badge strong { color: #6effc0; }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <nav class="navbar" aria-label="Navegación principal">
+        <a href="/" class="logo" aria-label="MisCalculadoras inicio">
+          <span class="logo-icon" aria-hidden="true">⊕</span>
+          <span class="logo-text">mis<strong>calculadoras</strong><span class="logo-domain">.com.mx</span></span>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="/" class="nav-link">Calculadora</a></li>
+          <li><a href="/calculadora-aguinaldo" class="nav-link">Aguinaldo</a></li>
+          <li><a href="/sobre-nosotros" class="nav-link">Nosotros</a></li>
+        </ul>
+        <button class="nav-cta" onclick="window.location.href='/'">Calcular ahora</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="contact-hero" aria-labelledby="contact-heading">
+    <div class="container">
+      <nav class="legal-breadcrumb" aria-label="Ruta de navegación">
+        <a href="/">Inicio</a>
+        <span aria-hidden="true">›</span>
+        <span aria-current="page">Contacto</span>
+      </nav>
+      <div class="contact-hero-tag" aria-hidden="true">📬 Escríbenos</div>
+      <h1 id="contact-heading" class="contact-hero-title">
+        Estamos aquí<br/> <span>para ayudarte</span>
+      </h1>
+      <p class="contact-hero-sub">¿Tienes dudas sobre el cálculo de tu finiquito, aguinaldo o liquidación? ¿Sugerencias para mejorar? Escríbenos y te respondemos.</p>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- FORM -->
+      <div>
+        <div class="contact-form-wrap">
+          <div class="form-header">
+            <p class="form-header-tag">Formulario de contacto</p>
+            <h2>Envíanos un mensaje</h2>
+          </div>
+
+          <!-- SUCCESS MESSAGE (hidden by default) -->
+          <div class="cf-success" id="cf-success" role="alert" aria-live="polite" aria-hidden="true">
+            <div class="cf-success-icon" aria-hidden="true">✅</div>
+            <h3>¡Mensaje enviado!</h3>
+            <p>Gracias por escribirnos. Te responderemos en un máximo de <strong>48 horas hábiles</strong>.</p>
+          </div>
+
+          <div class="contact-form" id="contact-form" novalidate>
+            <div class="cf-row">
+              <div class="cf-group">
+                <label for="cf-nombre" class="cf-label">Nombre <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="cf-nombre"
+                  name="nombre"
+                  class="cf-input"
+                  placeholder="Tu nombre"
+                  required
+                  autocomplete="given-name"
+                  aria-required="true"
+                />
+              </div>
+              <div class="cf-group">
+                <label for="cf-apellido" class="cf-label">Apellido</label>
+                <input
+                  type="text"
+                  id="cf-apellido"
+                  name="apellido"
+                  class="cf-input"
+                  placeholder="Tu apellido"
+                  autocomplete="family-name"
+                />
+              </div>
+            </div>
+
+            <div class="cf-group">
+              <label for="cf-email" class="cf-label">Correo electrónico <span aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="cf-email"
+                name="email"
+                class="cf-input"
+                placeholder="tucorreo@ejemplo.com"
+                required
+                autocomplete="email"
+                aria-required="true"
+              />
+            </div>
+
+            <div class="cf-group">
+              <label for="cf-asunto" class="cf-label">Motivo del contacto <span aria-hidden="true">*</span></label>
+              <select id="cf-asunto" name="asunto" class="cf-select" required aria-required="true">
+                <option value="" disabled selected>Selecciona un motivo</option>
+                <option value="duda-calculadora">Duda sobre una calculadora</option>
+                <option value="error-calculo">Posible error en un cálculo</option>
+                <option value="sugerencia">Sugerencia o mejora</option>
+                <option value="colaboracion">Colaboración o prensa</option>
+                <option value="afiliados">Programa de afiliados</option>
+                <option value="derechos-arco">Ejercicio de derechos ARCO</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+
+            <div class="cf-group">
+              <label for="cf-mensaje" class="cf-label">Mensaje <span aria-hidden="true">*</span></label>
+              <textarea
+                id="cf-mensaje"
+                name="mensaje"
+                class="cf-textarea"
+                placeholder="Cuéntanos en qué podemos ayudarte..."
+                required
+                aria-required="true"
+                minlength="20"
+              ></textarea>
+            </div>
+
+            <div class="cf-check-group">
+              <input
+                type="checkbox"
+                id="cf-privacidad"
+                name="privacidad"
+                class="cf-checkbox"
+                required
+                aria-required="true"
+              />
+              <label for="cf-privacidad" class="cf-check-label">
+                He leído y acepto la <a href="/privacidad" target="_blank">Política de Privacidad</a>. Entiendo que mis datos serán usados exclusivamente para responder a mi consulta.
+              </label>
+            </div>
+
+            <button type="button" class="cf-submit" id="cf-submit-btn" onclick="submitContactForm()">
+              <span id="cf-btn-text">Enviar mensaje</span>
+              <span id="cf-btn-icon" aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="contact-sidebar" aria-label="Información de contacto">
+
+        <div class="contact-info-card">
+          <div class="info-card-icon" aria-hidden="true">📧</div>
+          <h2 class="info-card-title">Correo electrónico</h2>
+          <p class="info-card-text">
+            Escríbenos directamente a<br/>
+            <a href="mailto:contacto@miscalculadoras.com.mx">contacto@miscalculadoras.com.mx</a>
+          </p>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="info-card-icon" aria-hidden="true">⏱️</div>
+          <h2 class="info-card-title">Tiempo de respuesta</h2>
+          <p class="info-card-text">Respondemos todos los mensajes en un máximo de <strong>48 horas hábiles</strong>. Para asuntos urgentes, indícalo en el asunto de tu mensaje.</p>
+        </div>
+
+        <div class="contact-dark-card">
+          <p class="contact-dark-card-title">Preguntas frecuentes</p>
+
+          <div class="faq-mini-item">
+            <p class="faq-mini-q">¿Las calculadoras son 100% gratuitas?</p>
+            <p class="faq-mini-a">Sí. Todas nuestras herramientas son completamente gratuitas y no requieren registro.</p>
+          </div>
+          <div class="faq-mini-item">
+            <p class="faq-mini-q">¿Guardan mis datos financieros?</p>
+            <p class="faq-mini-a">No. Todo se procesa en tu navegador. No almacenamos ningún dato que ingreses en las calculadoras.</p>
+          </div>
+          <div class="faq-mini-item">
+            <p class="faq-mini-q">¿Cómo puedo ejercer mis derechos ARCO?</p>
+            <p class="faq-mini-a">Selecciona "Ejercicio de derechos ARCO" en el formulario o consulta nuestra <a href="/privacidad#derechos">Política de Privacidad</a>.</p>
+          </div>
+          <div class="faq-mini-item">
+            <p class="faq-mini-q">¿Ofrecen asesoría legal personalizada?</p>
+            <p class="faq-mini-a">No somos despacho legal. Nuestras herramientas son orientativas. Para asesoría, te recomendamos un abogado laboral.</p>
+          </div>
+
+          <div class="response-badge" aria-label="Estado de respuestas">
+            <div class="response-badge-dot" aria-hidden="true"></div>
+            <p>Respondiendo mensajes · <strong>menos de 48h</strong></p>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+  </div>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo" aria-label="MisCalculadoras inicio">
+            <span class="logo-icon" aria-hidden="true">⊕</span>
+            <span class="logo-text">mis<strong>calculadoras</strong><span class="logo-domain">.com.mx</span></span>
+          </a>
+          <p class="footer-brand-desc">Herramientas financieras gratuitas para mexicanos. Cálculos basados en la legislación vigente.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Calculadoras">
+          <h3 class="footer-nav-title">Calculadoras</h3>
+          <ul role="list">
+            <li><a href="/calculadora-finiquito" class="footer-link">Finiquito</a></li>
+            <li><a href="/calculadora-aguinaldo" class="footer-link">Aguinaldo</a></li>
+            <li><a href="/calculadora-isr" class="footer-link">ISR</a></li>
+            <li><a href="/calculadora-liquidacion" class="footer-link">Liquidación</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Legal">
+          <h3 class="footer-nav-title">Legal</h3>
+          <ul role="list">
+            <li><a href="/privacidad" class="footer-link">Política de privacidad</a></li>
+            <li><a href="/terminos" class="footer-link">Términos de uso</a></li>
+            <li><a href="/aviso-legal" class="footer-link">Aviso legal</a></li>
+            <li><a href="/contacto" class="footer-link" aria-current="page">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 MisCalculadoras.com.mx · Todos los derechos reservados</p>
+        <p class="footer-disclaimer">Información basada en la Ley Federal del Trabajo · Actualizado 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+  <script>
+    function submitContactForm() {
+      const nombre = document.getElementById('cf-nombre').value.trim();
+      const email = document.getElementById('cf-email').value.trim();
+      const asunto = document.getElementById('cf-asunto').value;
+      const mensaje = document.getElementById('cf-mensaje').value.trim();
+      const privacidad = document.getElementById('cf-privacidad').checked;
+
+      // Basic validation
+      if (!nombre) { alert('Por favor ingresa tu nombre.'); document.getElementById('cf-nombre').focus(); return; }
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { alert('Por favor ingresa un correo electrónico válido.'); document.getElementById('cf-email').focus(); return; }
+      if (!asunto) { alert('Por favor selecciona el motivo del contacto.'); document.getElementById('cf-asunto').focus(); return; }
+      if (!mensaje || mensaje.length < 20) { alert('Por favor escribe un mensaje de al menos 20 caracteres.'); document.getElementById('cf-mensaje').focus(); return; }
+      if (!privacidad) { alert('Debes aceptar la Política de Privacidad para continuar.'); document.getElementById('cf-privacidad').focus(); return; }
+
+      // Simulate send — replace with your real endpoint (Formspree, EmailJS, etc.)
+      const btn = document.getElementById('cf-submit-btn');
+      const btnText = document.getElementById('cf-btn-text');
+      const btnIcon = document.getElementById('cf-btn-icon');
+
+      btn.disabled = true;
+      btnText.textContent = 'Enviando...';
+      btnIcon.textContent = '⏳';
+
+      setTimeout(function() {
+        document.getElementById('contact-form').style.display = 'none';
+        const success = document.getElementById('cf-success');
+        success.style.display = 'block';
+        success.setAttribute('aria-hidden', 'false');
+
+        // Track with GA4 if available
+        if (typeof gtag === 'function') {
+          gtag('event', 'contact_form_submit', {
+            event_category: 'engagement',
+            event_label: asunto
+          });
+        }
+      }, 1200);
+    }
+
+    // Track affiliate clicks
+    function trackAffiliate(name) {
+      if (typeof gtag === 'function') {
+        gtag('event', 'click_affiliate', {
+          event_category: 'affiliate',
+          event_label: name
+        });
+      }
+    }
+  </script>
+</body>
+</html>

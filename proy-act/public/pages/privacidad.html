@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Política de Privacidad | MisCalculadoras.com.mx</title>
+  <meta name="description" content="Conoce cómo MisCalculadoras.com.mx recopila, usa y protege tus datos personales. Cumplimos con la LFPDPPP y las mejores prácticas de privacidad en México." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://miscalculadoras.com.mx/privacidad" />
+
+  <meta property="og:title" content="Política de Privacidad | MisCalculadoras.com.mx" />
+  <meta property="og:description" content="Política de privacidad de MisCalculadoras.com.mx. Transparencia total sobre el uso de tus datos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://miscalculadoras.com.mx/privacidad" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="MisCalculadoras.com.mx" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Política de Privacidad",
+    "url": "https://miscalculadoras.com.mx/privacidad",
+    "description": "Política de privacidad de MisCalculadoras.com.mx",
+    "publisher": {
+      "@type": "Organization",
+      "name": "MisCalculadoras.com.mx",
+      "url": "https://miscalculadoras.com.mx"
+    },
+    "dateModified": "2026-01-01"
+  }
+  </script>
+
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <style>
+    /* ── Legal Pages Shared Styles ── */
+    .legal-hero {
+      background: var(--clr-dark);
+      padding: 60px 0 52px;
+      position: relative;
+      overflow: hidden;
+    }
+    .legal-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0,185,107,0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,185,107,0.05) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 80% 100% at 20% 50%, black 30%, transparent 100%);
+      pointer-events: none;
+    }
+    .legal-hero .container { position: relative; z-index: 1; }
+    .legal-breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.35);
+      margin-bottom: 20px;
+    }
+    .legal-breadcrumb a {
+      color: rgba(255,255,255,0.45) !important;
+      text-decoration: none !important;
+      transition: color 0.2s;
+    }
+    .legal-breadcrumb a:hover { color: var(--clr-accent) !important; }
+    .legal-breadcrumb-sep { font-size: 11px; }
+    .legal-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(0,185,107,0.12);
+      border: 1px solid rgba(0,185,107,0.25);
+      color: #6effc0;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .legal-hero-title {
+      font-family: 'Georgia', serif;
+      font-size: clamp(32px, 5vw, 56px);
+      font-weight: 700;
+      color: #f0f4ff;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    .legal-hero-meta {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .legal-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.4);
+    }
+    .legal-meta-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--clr-accent);
+    }
+
+    /* ── Layout ── */
+    .legal-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 48px;
+      align-items: start;
+      padding: 64px 0;
+    }
+    @media (max-width: 900px) {
+      .legal-layout { grid-template-columns: 1fr; }
+      .legal-sidebar { display: none; }
+    }
+
+    /* ── Sidebar TOC ── */
+    .legal-sidebar {
+      position: sticky;
+      top: 88px;
+    }
+    .toc-card {
+      background: var(--clr-surface);
+      border: 1px solid var(--clr-border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .toc-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--clr-text-muted);
+      margin-bottom: 16px;
+    }
+    .toc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .toc-item a {
+      display: block;
+      font-size: 13px;
+      color: var(--clr-text-muted) !important;
+      text-decoration: none !important;
+      padding: 7px 10px;
+      border-radius: 8px;
+      transition: all 0.2s;
+      line-height: 1.4;
+    }
+    .toc-item a:hover {
+      background: var(--clr-accent-light);
+      color: var(--clr-accent) !important;
+      text-decoration: none !important;
+    }
+    .toc-divider {
+      height: 1px;
+      background: var(--clr-border);
+      margin: 12px 0;
+    }
+    .toc-contact-card {
+      background: var(--clr-accent-light);
+      border: 1px solid rgba(0,185,107,0.2);
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 16px;
+      text-align: center;
+    }
+    .toc-contact-card p {
+      font-size: 12px;
+      color: var(--clr-text-muted);
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+    .toc-contact-card a.btn-toc {
+      display: inline-block;
+      background: var(--clr-accent);
+      color: #fff !important;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 999px;
+      text-decoration: none !important;
+      transition: background 0.2s;
+    }
+    .toc-contact-card a.btn-toc:hover { background: var(--clr-accent-dark); }
+
+    /* ── Content ── */
+    .legal-content { min-width: 0; }
+    .legal-section {
+      margin-bottom: 48px;
+      scroll-margin-top: 100px;
+    }
+    .legal-section-num {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--clr-accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+      font-family: 'Courier New', monospace;
+    }
+    .legal-section h2 {
+      font-family: 'Georgia', serif;
+      font-size: clamp(20px, 3vw, 26px);
+      font-weight: 700;
+      color: var(--clr-text);
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .legal-section p {
+      font-size: 15px;
+      color: var(--clr-text-muted);
+      line-height: 1.75;
+      margin-bottom: 14px;
+    }
+    .legal-section p:last-child { margin-bottom: 0; }
+    .legal-section ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin: 16px 0;
+    }
+    .legal-section ul li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 15px;
+      color: var(--clr-text-muted);
+      line-height: 1.65;
+    }
+    .legal-section ul li::before {
+      content: '→';
+      color: var(--clr-accent);
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .legal-section strong { color: var(--clr-text); font-weight: 700; }
+    .legal-divider {
+      height: 1px;
+      background: var(--clr-border);
+      margin-bottom: 48px;
+    }
+
+    /* ── Highlight box ── */
+    .legal-highlight {
+      background: var(--clr-accent-light);
+      border-left: 3px solid var(--clr-accent);
+      border-radius: 0 12px 12px 0;
+      padding: 20px 24px;
+      margin: 20px 0;
+    }
+    .legal-highlight p {
+      font-size: 14px;
+      color: var(--clr-text-muted);
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    /* ── Affiliate box ── */
+    .affiliate-box {
+      background: var(--clr-dark);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin: 24px 0;
+    }
+    .affiliate-box-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--clr-accent);
+      margin-bottom: 12px;
+      font-family: 'Courier New', monospace;
+    }
+    .affiliate-box p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+    .affiliate-box p:last-child { margin-bottom: 0; }
+    .affiliate-box strong { color: rgba(255,255,255,0.9); }
+
+    /* ── Last updated bar ── */
+    .legal-updated-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--clr-surface-2);
+      border: 1px solid var(--clr-border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .legal-updated-bar p {
+      font-size: 13px;
+      color: var(--clr-text-muted);
+      margin: 0;
+    }
+    .legal-updated-bar strong { color: var(--clr-text); }
+    .print-btn {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--clr-text-muted);
+      background: none;
+      border: 1px solid var(--clr-border);
+      border-radius: 8px;
+      padding: 7px 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .print-btn:hover { border-color: var(--clr-accent); color: var(--clr-accent); }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <nav class="navbar" aria-label="Navegación principal">
+        <a href="/" class="logo" aria-label="MisCalculadoras inicio">
+          <span class="logo-icon" aria-hidden="true">⊕</span>
+          <span class="logo-text">mis<strong>calculadoras</strong><span class="logo-domain">.com.mx</span></span>
+        </a>
+        <ul class="nav-links" role="list">
+          <li><a href="/" class="nav-link">Calculadora</a></li>
+          <li><a href="/calculadora-aguinaldo" class="nav-link">Aguinaldo</a></li>
+          <li><a href="/contacto" class="nav-link">Contacto</a></li>
+        </ul>
+        <button class="nav-cta" onclick="window.location.href='/'">
+          Calcular ahora
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="legal-hero" aria-labelledby="legal-heading">
+    <div class="container">
+      <nav class="legal-breadcrumb" aria-label="Ruta de navegación">
+        <a href="/">Inicio</a>
+        <span class="legal-breadcrumb-sep" aria-hidden="true">›</span>
+        <span aria-current="page">Política de privacidad</span>
+      </nav>
+      <div class="legal-tag" aria-hidden="true">
+        <span>⚖</span> Legal
+      </div>
+      <h1 id="legal-heading" class="legal-hero-title">Política de Privacidad</h1>
+      <div class="legal-hero-meta">
+        <div class="legal-meta-item">
+          <span class="legal-meta-dot"></span>
+          Última actualización: enero 2026
+        </div>
+        <div class="legal-meta-item">
+          <span class="legal-meta-dot"></span>
+          Conforme a LFPDPPP
+        </div>
+        <div class="legal-meta-item">
+          <span class="legal-meta-dot"></span>
+          MisCalculadoras.com.mx
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <div class="container">
+    <div class="legal-layout">
+
+      <!-- SIDEBAR -->
+      <aside class="legal-sidebar" aria-label="Tabla de contenidos">
+        <div class="toc-card">
+          <p class="toc-title">Contenido</p>
+          <ul class="toc-list" role="list">
+            <li class="toc-item"><a href="#responsable">1. Responsable de los datos</a></li>
+            <li class="toc-item"><a href="#datos-recabados">2. Datos que recabamos</a></li>
+            <li class="toc-item"><a href="#finalidades">3. Finalidades del tratamiento</a></li>
+            <li class="toc-item"><a href="#cookies">4. Uso de cookies</a></li>
+            <li class="toc-item"><a href="#afiliados">5. Divulgación de afiliados</a></li>
+            <li class="toc-item"><a href="#terceros">6. Terceros y transferencias</a></li>
+            <li class="toc-item"><a href="#derechos">7. Tus derechos ARCO</a></li>
+            <li class="toc-item"><a href="#menores">8. Menores de edad</a></li>
+            <li class="toc-item"><a href="#cambios">9. Cambios a esta política</a></li>
+            <li class="toc-item"><a href="#contacto">10. Contacto</a></li>
+          </ul>
+          <div class="toc-divider"></div>
+          <div class="toc-contact-card">
+            <p>¿Dudas sobre tus datos? Escríbenos directamente.</p>
+            <a href="/contacto" class="btn-toc">Contactar</a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- MAIN CONTENT -->
+      <main class="legal-content" role="main">
+
+        <div class="legal-updated-bar">
+          <p>Este documento fue actualizado el <strong>1 de enero de 2026</strong>. Te recomendamos revisarlo periódicamente.</p>
+          <button class="print-btn" onclick="window.print()">Imprimir</button>
+        </div>
+
+        <div class="legal-highlight">
+          <p>En <strong>MisCalculadoras.com.mx</strong> respetamos y protegemos tu privacidad. Esta política explica qué información recopilamos, cómo la usamos y cuáles son tus derechos. Al usar nuestro sitio, aceptas las prácticas descritas aquí.</p>
+        </div>
+
+        <!-- 1 -->
+        <section class="legal-section" id="responsable" aria-labelledby="sec1-heading">
+          <p class="legal-section-num">01</p>
+          <h2 id="sec1-heading">Responsable del tratamiento de datos</h2>
+          <p>El responsable del tratamiento de tus datos personales es <strong>MisCalculadoras.com.mx</strong>, sitio web especializado en herramientas de cálculo financiero y laboral para usuarios en México.</p>
+          <p>Puedes contactarnos en cualquier momento a través de nuestro <a href="/contacto">formulario de contacto</a> o al correo electrónico <strong>contacto@miscalculadoras.com.mx</strong>.</p>
+        </section>
+        <div class="legal-divider" aria-hidden="true"></div>
+
+        <!-- 2 -->
+        <section class="legal-section" id="datos-recabados" aria-labelledby="sec2-heading">
+          <p class="legal-section-num">02</p>
+          <h2 id="sec2-heading">Datos que recabamos</h2>
+          <p>Recopilamos únicamente la información mínima necesaria para brindarte el servicio. Estos datos incluyen:</p>
+          <ul>
+            <li><strong>Datos de uso:</strong> información sobre cómo interactúas con nuestra calculadora (sin identificarte personalmente), como los valores numéricos ingresados en los formularios de cálculo.</li>
+            <li><strong>Datos técnicos:</strong> dirección IP, tipo de navegador, sistema operativo, páginas visitadas, tiempo de sesión y datos de referencia. Esta información es recabada automáticamente por nuestros servidores y herramientas de análisis.</li>
+            <li><strong>Datos de contacto:</strong> nombre y correo electrónico, únicamente si decides enviarnos un mensaje a través de nuestro formulario de contacto.</li>
+            <li><strong>Cookies y tecnologías similares:</strong> utilizamos cookies propias y de terceros para mejorar tu experiencia. Ver sección 4 para más detalles.</li>
+          </ul>
+          <p><strong>No recopilamos datos financieros reales.</strong> Los valores que ingresas en nuestra calculadora (salario, días trabajados, etc.) se procesan exclusivamente en tu navegador y no se almacenan en nuestros servidores.</p>
+        </section>
+        <div class="legal-divider" aria-hidden="true"></div>
+
+        <!-- 3 -->
+        <section class="legal-section" id="finalidades" aria-labelledby="sec3-heading">
+          <p class="legal-section-num">03</p>
+          <h2 id="sec3-heading">Finalidades del tratamiento</h2>
+          <p>Utilizamos la información recabada para las siguientes <strong>finalidades primarias</strong> (necesarias para el servicio):</p>
+          <ul>
+            <li>Operar y mantener el sitio web y sus herramientas de cálculo.</li>
+            <li>Analizar el rendimiento del sitio y mejorar la experiencia del usuario.</li>
+            <li>Responder a tus consultas y mensajes de contacto.</li>
+            <li>Garantizar la seguridad técnica del sitio.</li>
+          </ul>
+          <p>Y para las siguientes <strong>finalidades secundarias</strong> (puedes oponerte a ellas):</p>
+          <ul>
+            <li>Mostrarte contenido relevante y recomendaciones de productos financieros de terceros.</li>
+            <li>Medir el rendimiento de nuestras campañas de afiliación.</li>
+            <li>Personalizar la experiencia de navegación según tus intereses.</li>
+          </ul>
+        </section>
+        <div class="legal-divider" aria-hidden="true"></div>
+
+        <!-- 4 -->
+        <section class="legal-section" id="cookies" aria-labelledby="sec4-heading">
+          <p class="legal-section-num">04</p>
+          <h2 id="sec4-heading">Uso de cookies</h2>
+          <p>Nuestro sitio utiliza cookies y tecnologías de seguimiento similares. Las cookies son pequeños archivos de texto que se almacenan en tu dispositivo al visitar una página web.</p>
+          <p>Utilizamos los siguientes tipos de cookies:</p>
+          <ul>
+            <li><strong>Cookies esenciales:</strong> necesarias para el funcionamiento del sitio. No pueden desactivarse.</li>
+            <li><strong>Cookies analíticas:</strong> nos permiten entender cómo los usuarios interactúan con el sitio (por ejemplo, Google Analytics). Recopilan información de forma anónima y agregada.</li>
+            <li><strong>Cookies de afiliación:</strong> registran los clics en enlaces de afiliados para fines de comisión. No almacenan información personal identificable.</li>
+            <li><strong>Cookies de personalización:</strong> recuerdan tus preferencias de navegación.</li>
+          </ul>
+          <p>Puedes controlar y eliminar las cookies a través de la configuración de tu navegador. Ten en cuenta que deshabilitar ciertas cookies puede afectar la funcionalidad del sitio.</p>
+        </section>
+        <div class="legal-divider" aria-hidden="true"></div>
+
+        <!-- 5 -->
+        <section class="legal-section" id="afiliados" aria-labelledby="sec5-heading">
+          <p class="legal-section-num">05</p>
+          <h2 id="sec5-heading">Divulgación de relaciones de afiliación</h2>
+          <div class="affiliate-box">
+            <p class="affiliate-box-title">Aviso importante sobre afiliados</p>
+            <p>MisCalculadoras.com.mx <strong>participa en programas de afiliación</strong> con instituciones financieras, plataformas de crédito e inversión, y otros servicios relacionados.</p>
+            <p>Esto significa que algunos de los enlaces que aparecen en nuestro sitio son <strong>enlaces de afiliado</strong>. Si haces clic en uno de estos enlaces y realizas una acción (como solicitar un crédito o abrir una cuenta), podemos recibir una <strong>comisión económica</strong> sin costo adicional para ti.</p>
+            <p>Esta compensación <strong>nunca influye</strong> en la objetividad de nuestra información ni en la funcionalidad de nuestras calculadoras. Nuestros cálculos siempre están basados en la Ley Federal del Trabajo.</p>
+          </div>
+          <p>Los enlaces de afiliado están marcados con el atributo <code>rel="sponsored"</code> conforme a las directrices de Google y estándares internacionales de transparencia.</p>
+        </section>
+        <div class="legal-divider" aria-hidden="true"></div>
+
+        <!-- 6 -->
+        <section class="legal-section" id="terceros" aria-labelledby="sec6-heading">
+          <p class="legal-section-num">06</p>
+          <h2 id="sec6-heading">Terceros y transferencias de datos</h2>
+          <p>Podemos compartir datos con los siguientes terceros, únicamente en la medida necesaria:</p>
+          <ul>
+            <li><strong>Google Analytics:</strong> para análisis de tráfico y comportamiento del usuario. Google puede procesar datos en sus propios servidores conforme a sus términos de servicio.</li>
+            <li><strong>Redes de afiliación:</strong> como Admitad y otras plataformas similares, para el seguimiento y liquidación de comisiones de afiliación.</li>
+            <li><strong>Proveedores de alojamiento:</strong> nuestros servidores y proveedores de infraestructura técnica.</li>
+          </ul>
+          <p>No vendemos, alquilamos ni cedemos tu información personal a terceros para sus propios fines de marketing. Todas las transferencias se realizan bajo contratos que garantizan protección equivalente a la prevista en esta política.</p>
+        </section>
+        <div class="legal-divider" aria-hidden="true"></div>
+
+        <!-- 7 -->
+        <section class="legal-section" id="derechos" aria-labelledby="sec7-heading">
+          <p class="legal-section-num">07</p>
+          <h2 id="sec7-heading">Tus derechos ARCO</h2>
+          <p>Conforme a la <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)</strong> de México, tienes derecho a:</p>
+          <ul>
+            <li><strong>Acceso:</strong> conocer qué datos personales tuyos tenemos y cómo los usamos.</li>
+            <li><strong>Rectificación:</strong> solicitar la corrección de tus datos cuando sean inexactos o incompletos.</li>
+            <li><strong>Cancelación:</strong> pedir la eliminación de tus datos cuando ya no sean necesarios para el fin que los recabamos.</li>
+            <li><strong>Oposición:</strong> oponerte al tratamiento de tus datos para finalidades secundarias.</li>
+          </ul>
+          <p>Para ejercer tus derechos ARCO, envíanos un correo a <strong>contacto@miscalculadoras.com.mx</strong> con el asunto "Derechos ARCO" o utiliza nuestro <a href="/contacto">formulario de contacto</a>. Responderemos en un plazo máximo de <strong>20 días hábiles</strong>.</p>
+        </section>
+        <div class="legal-divider" aria-hidden="true"></div>
+
+        <!-- 8 -->
+        <section class="legal-section" id="menores" aria-labelledby="sec8-heading">
+          <p class="legal-section-num">08</p>
+          <h2 id="sec8-heading">Menores de edad</h2>
+          <p>Nuestro sitio está dirigido a personas mayores de <strong>18 años</strong>. No recopilamos intencionalmente datos personales de menores de edad. Si eres padre, madre o tutor y crees que un menor ha proporcionado información personal en nuestro sitio, contáctanos para eliminarla de inmediato.</p>
+        </section>
+        <div class="legal-divider" aria-hidden="true"></div>
+
+        <!-- 9 -->
+        <section class="legal-section" id="cambios" aria-labelledby="sec9-heading">
+          <p class="legal-section-num">09</p>
+          <h2 id="sec9-heading">Cambios a esta política</h2>
+          <p>Nos reservamos el derecho de actualizar esta política de privacidad en cualquier momento. Cuando realicemos cambios relevantes, actualizaremos la fecha de "Última actualización" en la parte superior de esta página.</p>
+          <p>Te recomendamos revisar esta página periódicamente. El uso continuado del sitio después de cualquier modificación implica tu aceptación de la política actualizada.</p>
+        </section>
+        <div class="legal-divider" aria-hidden="true"></div>
+
+        <!-- 10 -->
+        <section class="legal-section" id="contacto" aria-labelledby="sec10-heading">
+          <p class="legal-section-num">10</p>
+          <h2 id="sec10-heading">Contacto</h2>
+          <p>Si tienes preguntas, inquietudes o solicitudes relacionadas con esta política de privacidad o con el tratamiento de tus datos personales, puedes contactarnos a través de:</p>
+          <ul>
+            <li><strong>Correo electrónico:</strong> contacto@miscalculadoras.com.mx</li>
+            <li><strong>Formulario web:</strong> <a href="/contacto">miscalculadoras.com.mx/contacto</a></li>
+          </ul>
+          <p>Esta política de privacidad se rige por las leyes de los <strong>Estados Unidos Mexicanos</strong>, en particular la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y su Reglamento.</p>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo" aria-label="MisCalculadoras inicio">
+            <span class="logo-icon" aria-hidden="true">⊕</span>
+            <span class="logo-text">mis<strong>calculadoras</strong><span class="logo-domain">.com.mx</span></span>
+          </a>
+          <p class="footer-brand-desc">Herramientas financieras gratuitas para mexicanos. Cálculos basados en la legislación vigente.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Calculadoras">
+          <h3 class="footer-nav-title">Calculadoras</h3>
+          <ul role="list">
+            <li><a href="/calculadora-finiquito" class="footer-link">Finiquito</a></li>
+            <li><a href="/calculadora-aguinaldo" class="footer-link">Aguinaldo</a></li>
+            <li><a href="/calculadora-isr" class="footer-link">ISR</a></li>
+            <li><a href="/calculadora-liquidacion" class="footer-link">Liquidación</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Legal">
+          <h3 class="footer-nav-title">Legal</h3>
+          <ul role="list">
+            <li><a href="/privacidad" class="footer-link" aria-current="page">Política de privacidad</a></li>
+            <li><a href="/terminos" class="footer-link">Términos de uso</a></li>
+            <li><a href="/aviso-legal" class="footer-link">Aviso legal</a></li>
+            <li><a href="/contacto" class="footer-link">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 MisCalculadoras.com.mx · Todos los derechos reservados</p>
+        <p class="footer-disclaimer">Información basada en la Ley Federal del Trabajo · Actualizado 2026</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
